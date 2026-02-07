@@ -1,16 +1,18 @@
-# habit_wallet
+# Habit Wallet Lite
 
-A new Flutter project.
+## Features
+- Offline-first with Drift (SQLite)
+- Background sync with mock REST
+- Monthly summary chart
+- Deep links: app://tx/{id}
+- Local notifications at 8 PM
+- Light/Dark theme + Accessibility
+- English + Tamil localization
+- Clean Architecture + BLoC
+- CI with GitHub Actions
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Setup
+```sh
+flutter pub get
+flutter pub run build_runner build
+flutter run
